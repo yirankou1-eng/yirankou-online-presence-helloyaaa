@@ -184,33 +184,6 @@ window.SITE_DATA = {
 
   novels: [
     {
-      id: "perfect-sunset",
-      titleEn: "Perfect Sunset",
-      titleZh: "完美日落",
-      platformName: "DuYueDu (独阅读)",
-      status: "Completing ~Dec 28 · ~41,000 Chinese chars",
-      statusPlan: "Planning further polish in 2027 toward a publishing contract or a novella collection.",
-      genres: ["Psychological Suspense", "Dark Humor", "Metafiction (元小说)"],
-      url: "https://www.nkwwlkj.cn/book/book_detail/100190268",
-      cover: "作者和作品信息/完美日落电子书封.jpg",
-      coverCaption: "E-book Cover for Perfect Sunset",
-      blurb:
-        "An arrogant philosopher attempts to bend time end-to-end into a perfect circle, locking the world into a single repeating day where the sunset never falls. Determined to eliminate every \"variable\" from his experiment, he steps onto an uncontrollable road of crime and flight. From that day on, a mire of guilt drags him steadily toward ruin as his dream shatters layer by layer—yet the philosopher will never stop.",
-      overview:
-        "Laced with dark humor, absurdity, and a nested story-within-a-story structure, the novella follows self-proclaimed \"philosopher\" Chen Weiming from institutionalization and violent flight to hallucinatory therapy and a fatal end in a field of flowers—contrasted against Detective Li Qi and a Western writer named \"Mr. Fitzgerald\" whose own romance titled Perfect Sunset mirrors circular versus linear time. At its core, Chen embodies wounded pride: someone who would rather become a notoriety-seeking \"madman\" than accept being ordinary.",
-      excerpt: [
-        "Purple, orange, and gold clouds suddenly surged across the sky to meet his gaze, crashing in fiery waves against the warm setting sun. \"If only I could preserve this sunset,\" Chen Weiming sighed. \"Night would never fall; sunset would flow straight into sunrise in a perfect circle. Humanity would gain endless time—scholars would never race against deadlines, and the gravely ill would never fear failing to wake tomorrow…\"",
-        "How many days had it been? How many times had he written the proof across this chalkboard? Yet he could not stop; if he stopped, the loop would break and time would snap back into a straight line. Expressionless, he plucked two strands of his own hair. Hair and beard were linear too—even though he repeated his proof every day, they never reset at dawn. They only grew longer, marching toward the end of time. All he could do was pull them out to complete the cycle.",
-        "Sixteen empty chalk boxes, and still counting. When the number reached twenty-four, he threw them outside the door to complete the loop, just like a perfect clock."
-      ],
-      aiIllustration: {
-        src: "assets/ai-illustrations/perfect-sunset-excerpt.jpg",
-        fallbackSrc: aiFallbackSvgs.perfectSunset,
-        caption: "Circular proofs on a chalkboard and empty chalk boxes lined beneath a surging sunset."
-      },
-      defaultOpenExcerpt: true
-    },
-    {
       id: "black-backpack",
       titleEn: "An Eternal Day Inside a Black Backpack",
       titleZh: "黑书包里永恒的一天",
@@ -234,6 +207,33 @@ window.SITE_DATA = {
         src: "assets/ai-illustrations/black-backpack-excerpt.jpg",
         fallbackSrc: aiFallbackSvgs.blackBackpack,
         caption: "Rain seeping down a dark cavernous wall toward a faintly glowing vintage television."
+      },
+      defaultOpenExcerpt: true
+    },
+    {
+      id: "perfect-sunset",
+      titleEn: "Perfect Sunset",
+      titleZh: "完美日落",
+      platformName: "DuYueDu (独阅读)",
+      status: "Completing ~Dec 28 · ~41,000 Chinese chars",
+      statusPlan: "Planning further polish in 2027 toward a publishing contract or a novella collection.",
+      genres: ["Psychological Suspense", "Dark Humor", "Metafiction (元小说)"],
+      url: "https://www.nkwwlkj.cn/book/book_detail/100190268",
+      cover: "作者和作品信息/完美日落电子书封.jpg",
+      coverCaption: "E-book Cover for Perfect Sunset",
+      blurb:
+        "An arrogant philosopher attempts to bend time end-to-end into a perfect circle, locking the world into a single repeating day where the sunset never falls. Determined to eliminate every \"variable\" from his experiment, he steps onto an uncontrollable road of crime and flight. From that day on, a mire of guilt drags him steadily toward ruin as his dream shatters layer by layer—yet the philosopher will never stop.",
+      overview:
+        "Laced with dark humor, absurdity, and a nested story-within-a-story structure, the novella follows self-proclaimed \"philosopher\" Chen Weiming from institutionalization and violent flight to hallucinatory therapy and a fatal end in a field of flowers—contrasted against Detective Li Qi and a Western writer named \"Mr. Fitzgerald\" whose own romance titled Perfect Sunset mirrors circular versus linear time. At its core, Chen embodies wounded pride: someone who would rather become a notoriety-seeking \"madman\" than accept being ordinary.",
+      excerpt: [
+        "Purple, orange, and gold clouds suddenly surged across the sky to meet his gaze, crashing in fiery waves against the warm setting sun. \"If only I could preserve this sunset,\" Chen Weiming sighed. \"Night would never fall; sunset would flow straight into sunrise in a perfect circle. Humanity would gain endless time—scholars would never race against deadlines, and the gravely ill would never fear failing to wake tomorrow…\"",
+        "How many days had it been? How many times had he written the proof across this chalkboard? Yet he could not stop; if he stopped, the loop would break and time would snap back into a straight line. Expressionless, he plucked two strands of his own hair. Hair and beard were linear too—even though he repeated his proof every day, they never reset at dawn. They only grew longer, marching toward the end of time. All he could do was pull them out to complete the cycle.",
+        "Sixteen empty chalk boxes, and still counting. When the number reached twenty-four, he threw them outside the door to complete the loop, just like a perfect clock."
+      ],
+      aiIllustration: {
+        src: "assets/ai-illustrations/perfect-sunset-excerpt.jpg",
+        fallbackSrc: aiFallbackSvgs.perfectSunset,
+        caption: "Circular proofs on a chalkboard and empty chalk boxes lined beneath a surging sunset."
       },
       defaultOpenExcerpt: false
     },

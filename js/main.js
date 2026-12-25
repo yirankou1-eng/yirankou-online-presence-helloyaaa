@@ -238,7 +238,7 @@ function renderArtworks() {
           class="art-btn"
           data-lightbox-src="${escapeHtml(art.src)}"
           data-lightbox-caption="${escapeHtml(art.title)}"
-          data-lightbox-meta="${escapeHtml(art.medium)} · Previously Unpublished"
+          data-lightbox-meta="${escapeHtml(art.medium)} · Personal Hobby"
         >
           <img src="${encodeURI(art.src)}" alt="${escapeHtml(art.title)}" loading="lazy" />
         </button>
